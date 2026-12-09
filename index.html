@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SlotFlow — AI-Powered Websites for Dental Clinics &amp; Local Businesses</title>
+  <meta
+    name="description"
+    content="Monthly AI-integrated websites for Dental Clinics & Medical Centers. Plans starting at $40/month with full maintenance and 7-day support."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css?v=6" />
+</head>
+<body>
+  <!-- Ambient Background Orbs for Glassmorphism -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span id="brand-name">SlotFlow</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#categories">Categories</a>
+        <a href="#demo">Live AI Demo</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact" class="btn btn-sm btn-primary">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section (Auto-adapts to active category) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-card reveal">
+          <div class="card-header">
+            <span class="status-dot"></span>
+            <span>What Your Business Gets</span>
+          </div>
+          <ul id="hero-highlights" class="highlight-list"></ul>
+          <div class="card-footer-note">
+            <span>Managed monthly by <strong id="hero-owner">Abdullah Bajwa</strong></span>
+            <a href="#contact">Message on LinkedIn &rarr;</a>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <div id="hero-badge" class="pill">🦷 Dental Clinics &amp; Medical Centers</div>
+          <h1 id="hero-title">24/7 AI Receptionist &amp; Website for Dental Clinics</h1>
+          <p id="hero-desc" class="hero-subtitle"></p>
+          <div class="hero-actions">
+            <a href="#demo" class="btn btn-primary">Try Live AI Demo</a>
+            <a href="#pricing" class="btn btn-outline">View Monthly Plans ($40–$120)</a>
+          </div>
+          <div id="hero-stats" class="hero-stats"></div>
+        </div>
+      </div>
+      <a href="#categories" class="scroll-cue" aria-label="Scroll to next section">
+        <span>Scroll to explore</span>
+        <span class="scroll-arrow">&darr;</span>
+      </a>
+    </section>
+
+    <!-- Dynamic Categories Section (Auto-expands as you add categories in data/categories.js) -->
+    <section id="categories" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Industries We Serve</span>
+          <h2>Choose Your Business Category</h2>
+          <p>
+            Select a category below to customize the AI demo, features, and blog articles.
+            New industries added to <code>data/categories.js</code> appear here automatically.
+          </p>
+        </div>
+        <div id="category-grid" class="category-grid"></div>
+      </div>
+    </section>
+
+    <!-- How SlotFlow AI Works Section (Interactive triggers open the floating SlotFlow AI widget) -->
+    <section id="demo" class="section">
+      <div class="container demo-layout">
+        <div class="demo-info reveal">
+          <span class="eyebrow">24/7 AI Automation</span>
+          <h2 id="demo-heading">Meet SlotFlow AI — Live Chat &amp; Voice</h2>
+          <p>
+            The <strong>SlotFlow AI</strong> assistant floats across the entire website at the
+            bottom-right corner. Visitors can chat, ask about prices, clinic hours, services,
+            or start a live voice call from any section.
+          </p>
+          <div class="quick-prompts-wrap">
+            <span class="label">Click any topic to test in SlotFlow AI:</span>
+            <div id="quick-prompts" class="quick-prompts"></div>
+          </div>
+          <div class="demo-cta-row">
+            <button type="button" id="open-widget-btn" class="btn btn-primary">
+              Open SlotFlow AI Chat
+            </button>
+            <button type="button" id="vapi-call-btn" class="btn btn-outline">
+              Start Voice Call
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-card ai-showcase-card reveal">
+          <div class="card-header">
+            <span class="status-dot"></span>
+            <span>Smart Floating AI Capabilities</span>
+            <span class="ai-wave" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </span>
+          </div>
+          <ul class="highlight-list ai-animated-list">
+            <li><strong>Instant Exact Answers:</strong> Responds immediately to Clinic, Hours, Prices &amp; Services</li>
+            <li><strong>Guided Booking Flow:</strong> Collects Name, Phone, Service &amp; Valid Time Step-by-Step</li>
+            <li><strong>Live Voice AI:</strong> Built-in one-tap voice call powered by SlotFlow AI</li>
+            <li><strong>Always Accessible:</strong> Floats smoothly at bottom-right across every page</li>
+          </ul>
+          <div class="card-footer-note">
+            <span id="vapi-status">Voice AI Ready — Click Start Voice Call</span>
+            <a href="#pricing">See Plans &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section ($40 / $80 / $120) -->
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Simple Monthly Pricing</span>
+          <h2>Transparent Packages</h2>
+          <p>
+            No huge upfront software fees. Pick a monthly plan that fits your clinic's growth stage.
+          </p>
+        </div>
+        <div id="pricing-grid" class="pricing-grid"></div>
+      </div>
+    </section>
+
+    <!-- Dynamic Blog Section -->
+    <section id="blog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Industry Insights</span>
+          <h2>AI Growth Blog</h2>
+          <p>
+            Targeted articles designed to help local businesses get more bookings with AI.
+          </p>
+        </div>
+        <div id="blog-filters" class="blog-filters"></div>
+        <div id="blog-grid" class="blog-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-contact">
+      <div class="container contact-box">
+        <div>
+          <span class="eyebrow">Get Started Today</span>
+          <h2>Ready to Add AI to Your Website?</h2>
+          <p>
+            Have a question or want to launch your monthly plan? Reach out directly via
+            <strong>LinkedIn DM</strong> or <strong>Email</strong>. Issues on our Overall (\$120/mo)
+            plan are resolved within <strong>7 days</strong>.
+          </p>
+        </div>
+        <div class="contact-cards">
+          <a
+            id="contact-linkedin"
+            href="https://www.linkedin.com/in/abdullah-bajwa-dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-card"
+          >
+            <span class="contact-label">LinkedIn DM</span>
+            <strong id="contact-linkedin-name">Abdullah Bajwa</strong>
+            <span class="contact-meta" id="contact-linkedin-url">linkedin.com/in/abdullah-bajwa-dev</span>
+          </a>
+          <a
+            id="contact-email"
+            href="mailto:abdullahbajwa4090@gmail.com"
+            class="contact-card"
+          >
+            <span class="contact-label">Direct Email</span>
+            <strong id="contact-email-addr">abdullahbajwa4090@gmail.com</strong>
+            <span class="contact-meta">Click to send an email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Blog Reader Modal -->
+  <div id="blog-modal" class="modal" hidden aria-modal="true" role="dialog">
+    <div class="modal-backdrop" id="modal-close-backdrop"></div>
+    <div class="modal-content">
+      <button id="modal-close-btn" class="modal-close" aria-label="Close article">&times;</button>
+      <span id="modal-category" class="pill"></span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-meta" class="modal-meta"></p>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-cta">
+        <a href="#pricing" id="modal-cta-btn" class="btn btn-primary">View Monthly Plans</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Section Scroll Dots -->
+  <nav class="section-scroll-dots" aria-label="Section Scroll Navigation">
+    <a href="#top" class="scroll-dot active" data-section="top" title="Home"></a>
+    <a href="#categories" class="scroll-dot" data-section="categories" title="Categories"></a>
+    <a href="#demo" class="scroll-dot" data-section="demo" title="24/7 AI Automation"></a>
+    <a href="#pricing" class="scroll-dot" data-section="pricing" title="Pricing"></a>
+    <a href="#blog" class="scroll-dot" data-section="blog" title="Blog"></a>
+    <a href="#contact" class="scroll-dot" data-section="contact" title="Contact"></a>
+  </nav>
+
+  <!-- Floating SlotFlow AI Chat & Voice Widget (Bottom-Right Across Entire Website) -->
+  <div id="floating-ai" class="floating-ai">
+    <div id="floating-chat-panel" class="chat-widget floating-panel" hidden aria-label="SlotFlow AI Assistant">
+      <div class="chat-header">
+        <div>
+          <strong id="chat-assistant-name">SlotFlow AI</strong>
+          <span id="chat-clinic-name" class="chat-sub">SlotFlow Dental Care</span>
+        </div>
+        <div class="chat-header-actions">
+          <button type="button" id="floating-voice-btn" class="voice-pill-btn" title="Start Voice Call">
+            🎙️ Voice
+          </button>
+          <button type="button" id="floating-close-btn" class="panel-close-btn" aria-label="Minimize chat">
+            &times;
+          </button>
+        </div>
+      </div>
+      <div id="chat-messages" class="chat-messages"></div>
+      <form id="chat-form" class="chat-form">
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Ask clinic, prices, hours, or book..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn btn-primary btn-sm">Send</button>
+      </form>
+    </div>
+
+    <button type="button" id="floating-launcher" class="floating-launcher" aria-label="Open SlotFlow AI">
+      <span class="launcher-pulse"></span>
+      <span class="launcher-icon">💬</span>
+      <span class="launcher-text">SlotFlow AI</span>
+    </button>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year"></span> <span id="footer-brand">SlotFlow</span> — Built by <span id="footer-owner">Abdullah Bajwa</span>.</p>
+      <div class="footer-links">
+        <a id="footer-linkedin" href="https://www.linkedin.com/in/abdullah-bajwa-dev/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a id="footer-email" href="mailto:abdullahbajwa4090@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js?v=6"></script>
+</body>
+</html>
