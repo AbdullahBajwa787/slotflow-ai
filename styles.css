@@ -306,7 +306,7 @@ body {
   border-color: var(--primary);
 }
 
-/* Hero — Card on LEFT, Main Heading/Copy on RIGHT */
+/* Hero — Main Heading/Copy on LEFT, Card on RIGHT */
 .hero {
   padding: 4.5rem 0 3.25rem;
   scroll-margin-top: 80px;
@@ -314,7 +314,7 @@ body {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 0.92fr 1.15fr;
+  grid-template-columns: 1.15fr 0.92fr;
   gap: 2.75rem;
   align-items: center;
 }
