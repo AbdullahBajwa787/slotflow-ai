@@ -53,6 +53,8 @@ const els = {
   floatingCloseBtn: document.getElementById("floating-close-btn"),
   floatingVoiceBtn: document.getElementById("floating-voice-btn"),
   openWidgetBtn: document.getElementById("open-widget-btn"),
+  navToggle: document.getElementById("nav-toggle"),
+  navLinks: document.getElementById("nav-links"),
 };
 
 let vapiInstance = null;
@@ -559,6 +561,18 @@ els.floatingLauncher?.addEventListener("click", () => {
 });
 els.floatingCloseBtn?.addEventListener("click", closeFloatingChat);
 els.openWidgetBtn?.addEventListener("click", openFloatingChat);
+
+els.navToggle?.addEventListener("click", () => {
+  const isOpen = els.navLinks.classList.toggle("is-open");
+  els.navToggle.setAttribute("aria-expanded", String(isOpen));
+});
+
+els.navLinks?.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    els.navLinks.classList.remove("is-open");
+    els.navToggle?.setAttribute("aria-expanded", "false");
+  });
+});
 
 function initScrollAnimations() {
   const targets = document.querySelectorAll(".reveal, .category-card, .price-card, .blog-card");

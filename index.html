@@ -88,7 +88,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=9" />
+  <link rel="stylesheet" href="./styles.css?v=10" />
 </head>
 <body>
   <!-- Ambient Background Orbs for Glassmorphism -->
@@ -105,7 +105,16 @@
         <span class="brand-dot"></span>
         <span id="brand-name">SlotFlow</span>
       </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Primary Navigation">
         <a href="#categories">Categories</a>
         <a href="#demo">Live AI Demo</a>
         <a href="#pricing">Pricing</a>
@@ -349,6 +358,6 @@
     </div>
   </footer>
 
-  <script type="module" src="./app.js?v=9"></script>
+  <script type="module" src="./app.js?v=10"></script>
 </body>
 </html>
