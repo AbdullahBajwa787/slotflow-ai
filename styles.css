@@ -228,12 +228,13 @@ body {
   text-decoration: none;
 }
 
-.brand-dot {
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: var(--primary);
-  box-shadow: 0 0 14px var(--primary), 0 0 0 4px var(--primary-glow);
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  object-fit: cover;
+  box-shadow: 0 4px 14px var(--primary-glow);
+  border: 1px solid var(--glass-border);
 }
 
 .nav-links {
